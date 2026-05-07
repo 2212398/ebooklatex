@@ -1,0 +1,16 @@
+services:
+  db:
+    image: postgres
+    container_name: postgres_ebooklatex
+    restart: always
+    environment:
+      POSTGRES_USER: u123
+      POSTGRES_PASSWORD: mk123
+      POSTGRES_DB: database_ebooklatex
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data/18
+
+volumes:
+  postgres_data:

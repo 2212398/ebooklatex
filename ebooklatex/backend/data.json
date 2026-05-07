@@ -1,0 +1,18 @@
+[
+  { "latex_content": "x^2 + y^2 = z^2", "order_index": 1 },
+  { "latex_content": "e^{i\\pi} + 1 = 0", "order_index": 2 },
+  { "latex_content": "\\int_0^1 x^2 \\; dx = 1/3", "order_index": 3 },
+  { "latex_content": "\\frac{d}{dx}\\sin(x) = \\cos(x)", "order_index": 4 },
+  { "latex_content": "\\sum_{k=1}^n k = n(n+1)/2", "order_index": 5 },
+  {
+    "latex_content": "\\lim_{x\\to 0} \\frac{\\sin x}{x} = 1",
+    "order_index": 6
+  },
+  { "latex_content": "a^2 - b^2 = (a-b)(a+b)", "order_index": 7 },
+  { "latex_content": "\\int_0^{2\\pi} \\sin(x) \\; dx = 0", "order_index": 8 },
+  {
+    "latex_content": "\\nabla \\cdot \\vec{E} = \\rho/\\varepsilon_0",
+    "order_index": 9
+  },
+  { "latex_content": "\\frac{1}{\\sqrt{2\\pi}} e^{-x^2/2}", "order_index": 10 }
+]
